@@ -1,0 +1,25 @@
+{
+ "name": "suivi-colis",
+ "private": true,
+ "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start"
+ },
+ "dependencies": {
+  "@supabase/ssr": "^0.5.0",
+  "@supabase/supabase-js": "^2.45.0",
+  "leaflet": "^1.9.4",
+  "next": "16.4.6",
+  "react": "^19.0.0",
+  "react-dom": "^19.0.0",
+  "searoute-ts": "^2.3.1",
+  "zod": "^4.6.7"
+ },
+ "devDependencies": {
+  "@types/leaflet": "^1.9.12",
+  "@types/node": "^22.0.0",
+  "@types/react": "^19.0.0",
+  "typescript": "^5.5.0"
+ }
+}
